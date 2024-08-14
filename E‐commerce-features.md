@@ -6,9 +6,9 @@
 * Role-Based Access Control (RBAC): The API should enforce different access levels based on user roles (e.g., admin, customer, vendor).
 2. Product Management
 * Product Catalog: The API should manage a catalog of products, including details like name, description, price, SKU, and inventory status.
-Product Search: Users should be able to search and filter products based on various attributes (e.g., category, price range, brand).
-Product Variations: Support for managing product variations, such as size, color, and other options.
-Inventory Management: The API should track product stock levels and automatically update inventory upon order placement.
+* Product Search: Users should be able to search and filter products based on various attributes (e.g., category, price range, brand).
+* Product Variations: Support for managing product variations, such as size, color, and other options.
+* Inventory Management: The API should track product stock levels and automatically update inventory upon order placement.
 3. Category Management
 * Category Creation: Admins should be able to create, update, and delete product categories.
 * Category Hierarchy: The API should support a hierarchical structure for categories (e.g., main categories and subcategories).
